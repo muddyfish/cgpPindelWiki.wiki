@@ -1,0 +1,1 @@
+![CancerIT](http://cancerit.github.io/cgpPindel/images/logo.png)
