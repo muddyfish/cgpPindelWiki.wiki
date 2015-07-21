@@ -1,4 +1,1 @@
-#FOOTER
-
-TEST
-
+cgpPindel maintained by CancerIT
